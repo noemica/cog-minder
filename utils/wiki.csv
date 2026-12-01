@@ -2672,7 +2672,29 @@ Instant Death|When a non-Cogmind bot hits 100% corruption, they will die at the 
 Evolving|
 [[System Restoration Modules]] active effect|
 [[Programmer]] effect to reset corruption (non-Cogmind only)[[/List]]","","","","","","","",""
-"Corruption Reduction Utilities","Part Supergroup","","","","","","Corruption Screens,Dynamic Insulation Systems,EM Disruption Fields,System Guards,System Restoration Modules","","",""
+"Corruption Reduction Utilities","Part Supergroup","[[Corruption]] Reduction [[Utilities]] are a collection of [[Processors]] and low-coverage Devices specialized in mitigating Corruption in a variety of ways.
+Note that, even though all sources of corruption (with the exception of [[X0-1V1]]) are reduced by EM damage type resistance, this page is not about EM [[Resistance Armor]] or EM [[Resistance Devices]] as their effect on Corruption is indirect/secondary, and not their primary purpose.
+
+[[Comment]]I don't know whether the Wastes EMP is defended against with the damage chance or the Trap chance of Dynamic Insulation Systems, and the wiki page for them doesn't specify either. Otherwise I'd have specified it.[[/Comment]]
+[[Heading]]Comparison of Common Parts[[/Heading]]
+[[Table]]Category|[[Dynamic Insulation Systems]]|[[EM Disruption Fields]]|[[Corruption Screens]]|[[System Guards]]|[[System Restoration Modules]]||
+Effect|Immunity to disruption from attacks and chance to prevent Corruption from EM damage, [[Wastes]] EMP, [[Shock Trap|Shock]] and [[EM Surge Trap|EM Surge Traps]]|Caps the amount of Corruption self and allies receive from external sources|Prevents Corruption from all sources besides [[X0-1V1]], at the cost of 2 integrity per Corruption point blocked|Stackable reduction to effective Corruption while functional|Chance every turn to purge 1 percent of Corruption at the cost of 3 integrity||
+Detachable|Yes|Yes|No, disposable|No|No, disposable||
+Higher ratings|Higher chance|Lower cap|Higher integrity (more uses)|Higher reduction|Higher integrity (more uses)/higher chance||
+Classes using part|[[Behemoth]], [[C-40 Crusher|Crusher]], [[Heavy]], [[Scraphulk]], [[Q-Series]], [[Spoiler]]various [[Prototype Robot|Prototype classes]][[/Spoiler]]|[[V-Series]]|[[Wizard]], [[Researcher]]|[[Demented]], [[Researcher]]|[[Operator]]||
+Other notes|Useful for defending against specific bots with a high disrupt chance, but somewhat limited in usefulness unless paired to support other parts, as the most common reason to want to mitigate Corruption is to be Corruption-free|For Cogmind, almost only useful for defending against Wastes EMP, but powerful for protecting allies, especially as Remote [[Shield Generators]]/[[Force Fields]] don't protect against Corruption whatsoever|Particularly helpful for nullifying the effect of the [[Wastes]] EMP|The only reliable long-term way to mitigate corruption from [[X0-1V1]]|The easiest Corruption Reduction Utility to loot from bots, and the only one capable of purging corruption, but somewhat awkward to have attached while Corruption-free
+[[/Table]]
+[[Comment]]I ordered the parts in order of what I think is their applicability; When receiving Corruption, I think (again, think) the order is:
+1 - Dynamic Insulation Systems might prevent corruption.
+2 - EM Disruption Fields caps it if it wasn't prevented.
+3 - Corruption Screens loses integrity for any remaining corruption.
+4 - System Guards allow ignoring corruption while you have it.
+5 - System Restoration Modules are there to end corruption.
+
+1, 2 and 3 are obviously applicable before 4 and 5, but I'm not sure if 3 really only applies after 1 and 2, or if 2 actually applies after 1 (though there'd be no functional difference if the latter didn't). Otherwise I would have written about the order of those three in this page.[[/Comment]]
+[[Comment]]I feel like I could write more in the ""other notes"" sections of Corruption Screens and System Guards, but maybe I actually wrote too much for the other parts?[[/Comment]]
+
+This page was last updated during Beta 17.1","","","","","Corruption Screens,Dynamic Insulation Systems,EM Disruption Fields,System Guards,System Restoration Modules","","",""
 "Corruption Screen","Part","","","","","","","","",""
 "Corruption Screens","Part Group","[[Processors]] that prevent the user from gaining [[Corruption]], instead losing integrity of the attached Corruption Screens. Some good use cases for them are:
 [[List]]
@@ -10812,8 +10834,9 @@ Intact 0b10 floor parts cannot appear adjacent to other parts or stockpiles, unl
 Intact 0b10 floor parts cannot appear adjacent to normal doors (not to be confused with Emergency Access doors), except in ""refuse rooms"" and Garrisons.|
 Intact 0b10 floor parts can only be of a rating lower than or equal to [11 - current depth], including [[Prototype Part|prototype parts]]. For instance, at depth -7, regular floor parts can only be rating 4 (prototype or not) or lower, as 11 - 7 = 4.|
 Intact 0b10 floor parts cannot appear in ""refuse rooms"" (initially full of debris) or in Wastes (except in Derelict tunnels' caches). Damaged 0b10 parts, meanwhile, can appear in both.
+Intact floor parts cannot appear in Garrisons, [[Caves]] or Derelict branches (such as [[Warlord (Location)]]) outside of specific recognizable prefabs, in which they'll usually be somewhat organized.
 [[/List]]
-Note that this is a list of restrictions for where regular parts can be when the map is entered; For instance, it is entirely possible for a [[Fabricator]] to create new parts or for existing parts to get displaced because a Trap at their original location was revealed, causing some real parts to be put in a scenario where they look like Mimics.
+Note that this is a list of restrictions for where regular parts can be when the map is entered, which doesn't account for any future disturbances; For instance, it is entirely possible for a [[Fabricator]] to create new parts or for existing parts to get displaced because a Trap at their original location was revealed, causing some real parts to be put in a scenario where they look like Mimics.
 
 Seeing that there's a part that shouldn't be there is only the first part, which many experienced players will do instinctively; The difficult part of recognizing Mimics is to have the presence of mind to question why something feels off and realize there's a Mimic, instead of blindly accepting some inexistent weirdness or stroke of luck. ""Huh, this part looks slightly weird. Is it because it's adjacent to an explosive machine?"", ""What!? i didn't know there could be parts there!"" and ""How did this [[Adv. Cloaking Device]] get here?"" are examples of insufficient thinking[[Comment]]Does this sounds rude? I can't tell, and can't think of a different phrasing that isn't less accurate.[[/Comment]]. These kinds of thoughts should be followed with ""Wait, is this an Item Mimic?"".
 
