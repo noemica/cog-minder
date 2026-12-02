@@ -10834,7 +10834,7 @@ Intact 0b10 floor parts cannot appear adjacent to other parts or stockpiles, unl
 Intact 0b10 floor parts cannot appear adjacent to normal doors (not to be confused with Emergency Access doors), except in ""refuse rooms"" and Garrisons.|
 Intact 0b10 floor parts can only be of a rating lower than or equal to [11 - current depth], including [[Prototype Part|prototype parts]]. For instance, at depth -7, regular floor parts can only be rating 4 (prototype or not) or lower, as 11 - 7 = 4.|
 Intact 0b10 floor parts cannot appear in ""refuse rooms"" (initially full of debris) or in Wastes (except in Derelict tunnels' caches). Damaged 0b10 parts, meanwhile, can appear in both.
-Intact floor parts cannot appear in Garrisons, [[Caves]] or Derelict branches (such as [[Warlord (Location)]]) outside of specific recognizable prefabs, in which they'll usually be somewhat organized.
+Intact floor parts cannot appear in Garrisons, [[Caves]] or Derelict branches (such as [[Warlord (Location)]]) outside of specific recognizable prefabs, where they'll usually be in somewhat organized stockpiles/caches.
 [[/List]]
 Note that this is a list of restrictions for where regular parts can be when the map is entered, which doesn't account for any future disturbances; For instance, it is entirely possible for a [[Fabricator]] to create new parts or for existing parts to get displaced because a Trap at their original location was revealed, causing some real parts to be put in a scenario where they look like Mimics.
 
